@@ -25,7 +25,7 @@ The project provides different modules for exploring sign-language features, lea
 - Node.js / Express (original project backend)
 
 ## Interface & Design
-
+![Signova Homepage](screenshots/signova-home.png)
 Signova features a dark, futuristic interface with:
 
 - Deep navy backgrounds.
