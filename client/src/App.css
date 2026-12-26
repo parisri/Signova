@@ -1,0 +1,311 @@
+
+/* =================================
+   SIGNOVA - DARK AI THEME
+   ================================= */
+
+:root {
+    --bg-primary: #0B1020;
+    --bg-secondary: #151D32;
+    --bg-card: #1B2540;
+    --accent-cyan: #20D9F5;
+    --accent-violet: #9270FF;
+    --text-primary: #E8EEFF;
+    --text-secondary: #B7C3DD;
+    --border-color: #34415F;
+}
+
+/* Main Page */
+
+body {
+    padding-top: 70px;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Headings */
+
+.heading {
+    margin-top: 30px;
+    text-align: center;
+    color: var(--accent-cyan);
+    font-weight: 700;
+}
+
+.section-heading {
+    color: var(--accent-cyan);
+    font-weight: 600;
+}
+
+.normal-text {
+    font-size: large;
+    color: var(--text-secondary);
+}
+
+/* Layout */
+
+.space-between {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.w-33 {
+    width: 32%;
+}
+
+.divider {
+    display: block;
+    height: 4px;
+    width: 5rem !important;
+    background: linear-gradient(90deg, var(--accent-cyan), var(--accent-violet));
+    border-radius: 5px;
+}
+
+/* Labels and Inputs */
+
+.label-style {
+    font-size: 20px;
+    margin-top: 30px;
+    color: var(--text-primary);
+}
+
+.input-style {
+    padding: 8px;
+    font-size: 18px !important;
+    margin-top: 20px !important;
+    background-color: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 8px;
+}
+
+.input-style:focus {
+    border-color: var(--accent-cyan) !important;
+    box-shadow: 0 0 8px rgba(32, 217, 245, 0.25) !important;
+    outline: none;
+}
+
+/* Buttons */
+
+.btn-style {
+    padding: 10px !important;
+    font-size: 20px !important;
+    margin-top: 20px !important;
+    background: linear-gradient(90deg, #167D9A, #6950C9) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    transition: 0.3s ease;
+}
+
+.btn-style:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(32, 217, 245, 0.25);
+}
+
+.btn-gap {
+    margin-top: 50px !important;
+}
+
+.btn-start {
+    border: none !important;
+    background: linear-gradient(90deg, #167D9A, #6950C9) !important;
+    color: white !important;
+}
+
+/* Avatar and Bot */
+
+.bot-label {
+    margin-top: 20px;
+    font-size: 25px;
+    text-align: center;
+    color: var(--accent-cyan);
+}
+
+.bot-image {
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 30px;
+    border: 2px solid var(--accent-violet);
+    transition: 0.3s ease;
+}
+
+.bot-image:hover {
+    border-width: 3px;
+    box-shadow: 0 0 15px rgba(146, 112, 255, 0.3);
+}
+
+canvas {
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+}
+
+/* Icons */
+
+i {
+    margin-left: 20px;
+}
+
+/* Homepage */
+
+.home-gradient {
+    background: linear-gradient(
+        135deg,
+        #0B1020 0%,
+        #151D32 55%,
+        #20204A 100%
+    );
+    min-height: calc(100vh - 70px);
+    flex-direction: column;
+}
+
+/* Footer */
+
+.footer-text,
+.footer-link {
+    text-decoration: none;
+    color: var(--text-secondary);
+}
+
+.footer-link:hover {
+    color: var(--accent-cyan);
+}
+
+/* Cards */
+
+.card-footer-style {
+    background-color: #202B49 !important;
+    color: var(--text-primary) !important;
+    border-top: 1px solid var(--border-color) !important;
+}
+
+.card-background {
+    background: linear-gradient(145deg, #1B2540, #151D32) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 12px !important;
+    transition: 0.3s ease;
+}
+
+.card-background:hover {
+    box-shadow: 0 6px 22px rgba(32, 217, 245, 0.12);
+    transform: translateY(-3px);
+}
+
+/* Sign Buttons */
+
+.signs {
+    margin-top: 10px;
+    height: 35px;
+    color: white;
+    font-weight: bold;
+    background: linear-gradient(90deg, #167D9A, #6950C9);
+    border: none;
+    border-radius: 5px;
+}
+
+/* Horizontal Line */
+
+.hor-line {
+    border: 0;
+    clear: both;
+    display: block;
+    width: 85%;
+    background-color: var(--border-color);
+    height: 1px;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+    .space-between {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .w-33 {
+        width: 100%;
+    }
+
+    .heading {
+        font-size: 24px;
+    }
+}
+
+/* =================================
+   SIGNOVA - THEME FIX
+   ================================= */
+
+/* Make the entire application dark */
+
+html,
+body,
+#root {
+    background-color: #0B1020 !important;
+    color: #E8EEFF !important;
+    min-height: 100%;
+}
+
+/* Override Bootstrap white backgrounds */
+
+.bg-white,
+.bg-light {
+    background-color: #151D32 !important;
+    color: #E8EEFF !important;
+}
+
+/* Make all text inputs readable and editable */
+
+input,
+textarea,
+select,
+.form-control,
+.form-select {
+    background-color: #151D32 !important;
+    color: #E8EEFF !important;
+    border: 1px solid #34415F !important;
+    caret-color: #20D9F5 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #AAB6D0 !important;
+    opacity: 1;
+}
+
+/* Input focus */
+
+input:focus,
+textarea:focus,
+select:focus,
+.form-control:focus,
+.form-select:focus {
+    background-color: #151D32 !important;
+    color: #FFFFFF !important;
+    border-color: #20D9F5 !important;
+    box-shadow: 0 0 8px rgba(32, 217, 245, 0.2) !important;
+}
+
+/* Cards */
+
+.card {
+    background-color: #151D32 !important;
+    color: #E8EEFF !important;
+    border-color: #34415F !important;
+}
+
+/* Text inside the application */
+
+p,
+label,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: inherit;
+}
