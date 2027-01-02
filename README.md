@@ -1,4 +1,4 @@
-# Sig# Signova – An Avatar-Based Indian Sign Language Toolkit
+Signova – An Avatar-Based Indian Sign Language Toolkit
 
 Signova is a web-based Indian Sign Language (ISL) toolkit designed to support accessible communication and learning through visual sign-language resources and an interactive avatar-based experience.
 
