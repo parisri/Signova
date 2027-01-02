@@ -3,6 +3,13 @@
 Signova is a web-based Indian Sign Language (ISL) toolkit designed to support accessible communication and learning through visual sign-language resources and an interactive avatar-based experience.
 
 The project provides different modules for exploring sign-language features, learning ISL, viewing sign-language videos and creating simple videos using ISL gestures.
+## 🌐 Live Demo
+
+Try Signova here:
+https://signovaa-5b7gq6d62-pari-5ffc.vercel.app/
+
+Experience real-time Indian Sign Language translation 
+with an interactive 3D avatar.
 
 ## Features
 
